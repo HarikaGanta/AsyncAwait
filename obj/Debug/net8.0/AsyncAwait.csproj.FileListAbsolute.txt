@@ -1,0 +1,14 @@
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\bin\Debug\net8.0\AsyncAwait.exe
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\bin\Debug\net8.0\AsyncAwait.deps.json
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\bin\Debug\net8.0\AsyncAwait.runtimeconfig.json
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\bin\Debug\net8.0\AsyncAwait.dll
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\bin\Debug\net8.0\AsyncAwait.pdb
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.AssemblyInfoInputs.cache
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.AssemblyInfo.cs
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.csproj.CoreCompileInputs.cache
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.dll
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\refint\AsyncAwait.dll
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.pdb
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\AsyncAwait.genruntimeconfig.cache
+C:\Users\Harika\OneDrive\paltech-training\dotnet\AsyncAwait\obj\Debug\net8.0\ref\AsyncAwait.dll
